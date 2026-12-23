@@ -183,4 +183,4 @@ Replace `:id` with the actual event ID.
 
 ## Author
 
-Developed as a backend development assignment using Express.js, TypeScript, and MongoDB.
+Sanjida Rimi
