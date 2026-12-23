@@ -2,7 +2,7 @@ import { Request, Response } from "express";
 import Event from "../models/event.model";
 import { createEventValidationSchema } from "../validation/event.validation";
 
-// Create Event
+
 export const createEvent = async (
   req: Request,
   res: Response
