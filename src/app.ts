@@ -1,4 +1,5 @@
 import express, { Application } from "express";
+import router from "./routes/event.route";
 
 const app: Application = express();
 
@@ -10,5 +11,7 @@ app.get("/", (_req, res) => {
     message: "Event Booking API is running",
   });
 });
+
+app.use("/api/events", router);
 
 export default app;
